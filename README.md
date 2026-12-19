@@ -1,5 +1,7 @@
 # Алиса в Шизолесье
 
+**Версия 1.7.4 · Windows и WebGL · релиз 28 октября 2026 года.**
+
 **Готический пиксельный платформер о путешествии по собственному сну.** Алиса идёт через лес, замок и подземелье к дереву-дому, чтобы проснуться.
 
 [🎮 Играть в браузере](https://alice-in-schizoforest.vercel.app/) · [⬇️ Скачать Windows ZIP](https://github.com/neonkitts/Alice-in-Schizoforest/releases/download/v1.7.4/AliceInSchizoforest-Windows.zip) · [📂 Исходники Unity](Assets) · [📖 Игровой дизайн](docs/GAME_DESIGN_RU.md)
